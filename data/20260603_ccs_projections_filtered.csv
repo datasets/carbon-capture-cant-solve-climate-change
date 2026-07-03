@@ -1,0 +1,86 @@
+source,prediction_year,which_prediction,class,scenario,year,mt_co2_per_yr,notes
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2010,0,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2015,380,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2020,1013,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2025,1647,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2030,2280,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2035,3993,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2040,5705,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2045,7418,NA
+IEA ETP 2008 from Carl Greenfield,2008,1,business as usual,ACT,2050,9130,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,business as usual,BLUE,2010,0,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2015,51,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2020,102,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2025,756,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2030,1410,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2035,3070,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2040,4729,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2045,6389,NA
+IEA ETP 2010 from Carl Greenfield,2010,1,moderate,BLUE,2050,8048,NA
+"IEA WEO 2010; Fig. 13.9 (table within figure), p. 394",2010,2,moderate,450,2020,70,LW calculation from IEA table source
+"IEA WEO 2010; Fig. 13.9 (table within figure), p. 394",2010,2,moderate,450,2030,2567,LW calculation from IEA table source
+"IEA WEO 2010; Fig. 13.9 (table within figure), p. 394",2010,2,moderate,450,2035,3971,LW calculation from IEA table source
+"IEA WEO 2018; text on pp. 505, 506",2018,1,moderate,SDS,2025,150,NA
+"IEA WEO 2018; text on pp. 505, 506",2018,1,moderate,SDS,2040,2400,NA
+"IEA WEO 2021; Table A.4a, p. 298",2021,3,business as usual,SPS,2019,40,NA
+"IEA WEO 2021; Table A.4a, p. 298",2021,3,business as usual,SPS,2020,40,NA
+"IEA WEO 2021; Table A.4a, p. 298",2021,3,business as usual,SPS,2030,89,NA
+"IEA WEO 2021; Table A.4a, p. 298",2021,3,business as usual,SPS,2040,176,NA
+"IEA WEO 2021; Table A.4a, p. 298",2021,3,business as usual,SPS,2050,228,NA
+"IEA WEO 2021; Table A.4b, p. 303",2021,4,moderate,APS,2019,40,NA
+"IEA WEO 2021; Table A.4b, p. 303",2021,4,moderate,APS,2020,40,NA
+"IEA WEO 2021; Table A.4b, p. 303",2021,4,moderate,APS,2030,350,NA
+"IEA WEO 2021; Table A.4b, p. 303",2021,4,moderate,APS,2040,2501,NA
+"IEA WEO 2021; Table A.4b, p. 303",2021,4,moderate,APS,2050,3813,NA
+"IEA WEO 2021; Table A.4c, p. 308",2021,2,moderate,SDS,2019,40,NA
+"IEA WEO 2021; Table A.4c, p. 308",2021,2,moderate,SDS,2020,40,NA
+"IEA WEO 2021; Table A.4c, p. 308",2021,2,moderate,SDS,2030,892,NA
+"IEA WEO 2021; Table A.4c, p. 308",2021,2,moderate,SDS,2040,3461,NA
+"IEA WEO 2021; Table A.4c, p. 308",2021,2,moderate,SDS,2050,5404,NA
+"IEA WEO 2021; Table A.4d, p. 313",2021,1,aggressive,NZE,2019,40,NA
+"IEA WEO 2021; Table A.4d, p. 313",2021,1,aggressive,NZE,2020,40,NA
+"IEA WEO 2021; Table A.4d, p. 313",2021,1,aggressive,NZE,2030,1665,NA
+"IEA WEO 2021; Table A.4d, p. 313",2021,1,aggressive,NZE,2040,5619,NA
+"IEA WEO 2021; Table A.4d, p. 313",2021,1,aggressive,NZE,2050,7602,NA
+"IEA WEO 2022; Table A.4a, p.439",2022,1,business as usual,SPS,2021,43,NA
+"IEA WEO 2022; Table A.4a, p.439",2022,1,business as usual,SPS,2030,92,NA
+"IEA WEO 2022; Table A.4a, p.439",2022,1,business as usual,SPS,2040,272,NA
+"IEA WEO 2022; Table A.4a, p.439",2022,1,business as usual,SPS,2050,396,NA
+"IEA WEO 2022; Table A.4b, p. 444",2022,2,moderate,APS,2021,43,NA
+"IEA WEO 2022; Table A.4b, p. 444",2022,2,moderate,APS,2030,517,NA
+"IEA WEO 2022; Table A.4b, p. 444",2022,2,moderate,APS,2040,2428,NA
+"IEA WEO 2022; Table A.4b, p. 444",2022,2,moderate,APS,2050,4299,NA
+"IEA WEO 2022; Table A.4c, p. 449",2022,3,aggressive,NZE,2021,43,NA
+"IEA WEO 2022; Table A.4c, p. 449",2022,3,aggressive,NZE,2030,1224,NA
+"IEA WEO 2022; Table A.4c, p. 449",2022,3,aggressive,NZE,2040,4422,NA
+"IEA WEO 2022; Table A.4c, p. 449",2022,3,aggressive,NZE,2050,6231,NA
+"IEA WEO 2023; Table A.4a, p. 268",2023,1,business as usual,SPS,2022,42,NA
+"IEA WEO 2023; Table A.4a, p. 268",2023,1,business as usual,SPS,2030,116,NA
+"IEA WEO 2023; Table A.4a, p. 268",2023,1,business as usual,SPS,2035,197,NA
+"IEA WEO 2023; Table A.4a, p. 268",2023,1,business as usual,SPS,2040,276,NA
+"IEA WEO 2023; Table A.4a, p. 268",2023,1,business as usual,SPS,2050,401,NA
+"IEA WEO 2023; Table A.4b, p. 274",2023,2,moderate,APS,2022,42,NA
+"IEA WEO 2023; Table A.4b, p. 274",2023,2,moderate,APS,2030,441,NA
+"IEA WEO 2023; Table A.4b, p. 274",2023,2,moderate,APS,2035,1178,NA
+"IEA WEO 2023; Table A.4b, p. 274",2023,2,moderate,APS,2040,2061,NA
+"IEA WEO 2023; Table A.4b, p. 274",2023,2,moderate,APS,2050,3730,NA
+"IEA WEO 2023; Table A.4c, p. 280",2023,3,aggressive,NZE,2022,42,NA
+"IEA WEO 2023; Table A.4c, p. 280",2023,3,aggressive,NZE,2030,1024,NA
+"IEA WEO 2023; Table A.4c, p. 280",2023,3,aggressive,NZE,2035,2421,NA
+"IEA WEO 2023; Table A.4c, p. 280",2023,3,aggressive,NZE,2040,3724,NA
+"IEA WEO 2023; Table A.4c, p. 280",2023,3,aggressive,NZE,2050,6040,NA
+"IEA WEO 2024; Table A.4a, p. 300",2024,1,business as usual,SPS,2023,40,NA
+"IEA WEO 2024; Table A.4a, p. 300",2024,1,business as usual,SPS,2030,122,NA
+"IEA WEO 2024; Table A.4a, p. 300",2024,1,business as usual,SPS,2035,192,NA
+"IEA WEO 2024; Table A.4a, p. 300",2024,1,business as usual,SPS,2040,261,NA
+"IEA WEO 2024; Table A.4a, p. 300",2024,1,business as usual,SPS,2050,395,NA
+"IEA WEO 2024; Table A.4b, p. 306",2024,2,moderate,APS,2023,40,NA
+"IEA WEO 2024; Table A.4b, p. 306",2024,2,moderate,APS,2030,410,NA
+"IEA WEO 2024; Table A.4b, p. 306",2024,2,moderate,APS,2035,1261,NA
+"IEA WEO 2024; Table A.4b, p. 306",2024,2,moderate,APS,2040,2143,NA
+"IEA WEO 2024; Table A.4b, p. 306",2024,2,moderate,APS,2050,3731,NA
+"IEA WEO 2024; Table A.4c, p. 312",2024,3,aggressive,NZE,2023,40,NA
+"IEA WEO 2024; Table A.4c, p. 312",2024,3,aggressive,NZE,2030,1023,NA
+"IEA WEO 2024; Table A.4c, p. 312",2024,3,aggressive,NZE,2035,2540,NA
+"IEA WEO 2024; Table A.4c, p. 312",2024,3,aggressive,NZE,2040,4001,NA
+"IEA WEO 2024; Table A.4c, p. 312",2024,3,aggressive,NZE,2050,5924,NA

@@ -1,0 +1,24 @@
+source,actual_data,year,world_solar_pv_twh
+IEA ETP 2010; figure on p. 514,1,2000,0
+"IEA WEO 2004; Table 6.4, p. 204",1,2002,1
+IEA ETP 2010; figure on p. 514,1,2004,3
+"IEA WEO 2007, Annex A; p. 593",1,2005,3
+"IEA WEO 2008, Annex A; p. 507",1,2006,4
+"IEA WEO 2009, Annex A; p. 623",1,2007,5
+IEA ETP 2010; Fig. on p. 514,1,2008,14
+"IEA WEO 2011, Annex A; p. 546",1,2009,20
+"IEA WEO 2012, Annex A; p. 554",1,2010,32
+"IEA WEO 2013, Annex A; p. 574",1,2011,61
+"IEA WEO 2014, Annex A; p. 608",1,2012,97
+"IEA WEO 2015, Annex A; p. 586",1,2013,139
+"IEA WEO 2016, Annex A; p. 552",1,2014,190
+"IEA WEO 2017, Annex A; p. 650",1,2015,247
+"IEA WEO 2018, Annex A; p. 528",1,2016,328
+IEA WEO 2019; p. 680,1,2017,443
+"IEA WEO 2020; Table A.3, p. 345",1,2018,554
+"IEA WEO 2021; Table A.3a, p. 297",1,2019,681
+"IEA WEO 2022; Table A.3a, p. 438",1,2020,824
+"IEA WEO 2023; Table A.3a, p. 267",1,2021,1023
+"IEA WEO 2024; Table A.3a, p. 299",1,2022,1294
+"IEA WEO 2024; Table A.3a, p. 299",1,2023,1612
+"Estimate based on mulitplying 2023 value by 1.3, based on reported increase of 30% YOY in solar PV capacity (Ember Energy report and IEA 2024 mid-year update)",1,2024,2073
